@@ -37,7 +37,7 @@ The receiver can obtain this result and the three labels together because the hi
 
 ### Mismatch turns perfect cancellation into a small edge probability
 
-Keep the four-label example with label 4 missing. Let the reference phases stay fixed while signal phase increments on labels 1 and 2 are $+\eta$ and $-\eta$. Then the present–present edge $\{1,2\}$ has probability $(1-\cos(2\eta))/12$, whereas each present–missing edge still has probability $1/24$. The common phases continue to cancel because the two words have the same total histogram. A receiver can use several incidences at one label to tolerate the additional present–present events. [Bounded-mismatch degree receiver](../science/mismatch-copy-law.md#paired-receiver-with-a-degree-threshold)
+Keep the four-label example with label 4 missing. Let the reference phases stay fixed while signal phase increments on labels 1 and 2 are $+\eta$ and $-\eta$. Then the edge joining labels 1 and 2 has probability $(1-\cos(2\eta))/12$, whereas each present–missing edge still has probability $1/24$. The common phases continue to cancel because the two words have the same total histogram. A receiver can use several incidences at one label to tolerate the additional present–present events. [Bounded-mismatch degree receiver](../science/mismatch-copy-law.md#paired-receiver-with-a-degree-threshold)
 
 ## From individual outcomes to the estimates
 

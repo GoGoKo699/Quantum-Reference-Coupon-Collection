@@ -4,7 +4,7 @@ Keep the [two-source model](model.md), but let the signal phases be $\phi_j+\the
 
 ## The total copy law
 
-Let $B_\delta(n,m,\eta)$ be the smallest total $T+R$ for which a receiver using $T$ signal and $R$ reference copies returns the whole missing set with worst-case error at most $\delta$. The minimization allows arbitrary collective measurements and any split between the sources. Fix $m\ge1$ and $0<\delta<1$. Set $\eta_* = \min\{\eta,1/4\}$. With natural logarithms,
+Let $B_\delta(n,m,\eta)$ be the smallest total $T+R$ for which a receiver using $T$ signal and $R$ reference copies returns the whole missing set with worst-case error at most $\delta$. The minimization allows arbitrary collective measurements and any split between the sources. Fix $m\ge1$ and $0<\delta<1$. Set $`\eta_* = \min\{\eta,1/4\}`$. With natural logarithms,
 
 ```math
 B_\delta(n,m,\eta)
@@ -25,9 +25,9 @@ Write $k=n-m$. Measure $L$ independent signal–reference pairs in the [paired b
 \frac{1}{n}\left(\frac{m}{2k}+2\eta^2\right)=\frac{p}{n}.
 ```
 
-Indeed, its edges to missing labels each have probability $1/(2nk)$, and a present–present edge $\{i,j\}$ has probability $(1-\cos(\theta_i-\theta_j))/(nk)$. The bound uses $1-\cos x\le x^2/2$. Incidences of a given label are independent across pairs. Degrees of different labels may be correlated.
+Indeed, its edges to missing labels each have probability $1/(2nk)$, and a present–present edge joining $i$ and $j$ has probability $(1-\cos(\theta_i-\theta_j))/(nk)$. The bound uses $1-\cos x\le x^2/2$. Incidences of a given label are independent across pairs. Degrees of different labels may be correlated.
 
-Choose an integer $C\ge\max\{8,16\log(2m/\delta)\}$ and write $q=e(C+1)p$. When $q\le1/2$, set
+Choose an integer $`C\ge\max\{8,16\log(2m/\delta)\}`$ and write $q=e(C+1)p$. When $q\le1/2$, set
 
 ```math
 h=\left\lceil\frac{\log(2n/\delta)}{\log(1/q)}\right\rceil,
@@ -42,7 +42,7 @@ Return the labels with degree at least $h$, using a fixed $m$-set if the count i
 
 There are at most $n$ present labels, so the total probability of any false inclusion is at most $\delta/2$. For each missing label the degree is binomial with mean $\mu=L/(2n)\ge Ch/2$. Since $h\le\mu/2$, the lower-tail bound is $\Pr(D_i<h)\le e^{-\mu/8}\le e^{-Ch/16}$. A union bound over $m$ labels gives at most $\delta/2$ probability of any missed label.
 
-For all sufficiently small $\eta$ and sufficiently large $n$, $q\le1/2$. Uniformly in this range, $q$ is within fixed positive factors of $\eta^2+1/n$, so $\log(1/q)$ is within fixed factors of $\min\{1+\log(1/\eta),\log n\}$. Thus $2L$ has the order in the theorem. For widths above this small constant, the theorem's expression has order $n\log n$. Basis measurements on $\lceil k\log(k/\delta)\rceil$ signal copies see every present label except with probability at most $\delta$. Both receiver budgets count all specimens consumed. The paired implementation uses $O(\log n)$ elementary quantum gates per pair and classical degree counters.
+For all sufficiently small $\eta$ and sufficiently large $n$, $q\le1/2$. Uniformly in this range, $q$ is within fixed positive factors of $\eta^2+1/n$, so $\log(1/q)$ is within fixed factors of $`\min\{1+\log(1/\eta),\log n\}`$. Thus $2L$ has the order in the theorem. For widths above this small constant, the theorem's expression has order $n\log n$. Basis measurements on $\lceil k\log(k/\delta)\rceil$ signal copies see every present label except with probability at most $\delta$. Both receiver budgets count all specimens consumed. The paired implementation uses $O(\log n)$ elementary quantum gates per pair and classical degree counters.
 
 ## An arc estimate with a growing degree cutoff
 
