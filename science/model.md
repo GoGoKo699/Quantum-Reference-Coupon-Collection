@@ -27,6 +27,8 @@ The maximum permits every collective positive operator-valued measure (POVM) ind
 | What can any receiver do at finite budgets? | The [histogram converse](histogram-converse.md) gives a bound in terms of unseen labels. The [histogram Gram formulation](linear-budget.md) determines the exact optimum by finite-dimensional optimization. |
 | What is the leading cost for fixed $m$? | The [linear-budget law](linear-budget.md) determines success when each count grows linearly. The [block receiver](block-receiver.md) achieves the separate sharp reference limit below the classical coupon threshold and across its critical window. |
 
+In the bounded-mismatch extension the reference keeps the phases $\phi_i$ and the signal uses $\phi_i+\theta_i$ on $S$, with one unknown vector fixed throughout the acquisitions and known bound $|\theta_i|\le\eta$. The [mismatch copy law](mismatch-copy-law.md) minimizes $T+R$ over splits at fixed worst-case error, using that larger input class.
+
 The label axis is known even though coherent relative phases are unknown. Averaging over $\phi$ mixes the state between sectors with different total label counts and leaves same-count alternatives coherent. A joint measurement can use such alternatives. Exact matching of phases is meaningful at the copy interface, and the [mismatch analysis](phase-mismatch.md) specifies how results change when the source phases differ.
 
 This is a copy-access result. State production, shared source calibration, receiver gates and memory have [separate costs](resources.md).

@@ -37,6 +37,10 @@ The second inequality uses $r^{1-\mu/2}\le 8^{1-\mu/2}$. No independence of degr
 
 Together, the two cases give error at most $\delta$ using $L=\lceil 64 n\log(9m/\delta)\rceil$ copies of **each** source. If $k\lt 2m$, direct basis sampling instead recovers $S$ after $O(k\log(k/\delta))$ signals by collecting all present labels. The useful sample gap is in the sparse-missing regime. For fixed $m$ and fixed error, reference-assisted reception needs only a linear number of specimens, while the unrestricted [zero-reference optimum](histogram-converse.md) has the classical coupon scale.
 
+## Bounded phase mismatch
+
+If the two phases can differ by a known width, present labels can acquire spurious minus incidences while each missing label retains probability $1/(2n)$ per pair. The same circuit with a [width-dependent degree threshold](mismatch-copy-law.md#paired-receiver-with-a-degree-threshold) attains the optimal total copy order for fixed missing-set size and target error.
+
 ## Implementation
 
 Reversibly extract the orientation of a pair of distinct labels while sorting them. A Hadamard on the orientation bit then resolves plus or minus without revealing which input carried which label. Keep its Hadamard controlled on the labels being distinct and read out the sorted labels and sign. The orientation bit permits the comparison and conditional swap without erasing a register. A standard reversible comparator and controlled swaps cost $O(\log n)$ elementary reversible gates and use $O(\log n)$ work bits. The decoder stores counts only at observed endpoints. See [resource accounting](resources.md) for the output and source costs.

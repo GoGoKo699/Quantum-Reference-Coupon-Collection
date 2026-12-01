@@ -35,8 +35,12 @@ Take one reference and two signals. In the histogram with labels 1, 2, and 4, on
 
 The receiver can obtain this result and the three labels together because the histogram projector and the symmetric projector commute. If separately measured signal copies have already shown labels 1 and 2, a rejection with this histogram identifies 4. If either present label has yet to be confirmed, the histogram alone leaves ambiguity. The block analysis charges the extra signal copies, and gives a bound on the chance that the raw sample fails to certify a needed present label. [Block receiver and error bound](../science/block-receiver.md)
 
+### Mismatch turns perfect cancellation into a small edge probability
+
+Keep the four-label example with label 4 missing. Let the reference phases stay fixed while signal phase increments on labels 1 and 2 are $+\eta$ and $-\eta$. Then the edge joining labels 1 and 2 has probability $(1-\cos(2\eta))/12$, whereas each present–missing edge still has probability $1/24$. The common phases continue to cancel because the two words have the same total histogram. A receiver can use several incidences at one label to tolerate the additional present–present events. [Bounded-mismatch degree receiver](../science/mismatch-copy-law.md#paired-receiver-with-a-degree-threshold)
+
 ## From individual outcomes to the estimates
 
 The pair proof repeats the edge measurement and separates the missing and present degree distributions. The histogram converse counts assignments still possible after granting membership information about every observed label. The block receiver acquires that information with high probability when signal copies per reference grow. With a fixed number of missing labels and both budgets linear, the conditional Gram matrix describes how much a joint receiver can distinguish among the possible missing sets within the same histogram. [Finite pair guarantee](../science/paired-receiver.md) · [Occupancy bound](../science/histogram-converse.md) · [Collective linear law](../science/linear-budget.md)
 
-Return to the [milestone map](MILESTONES.md) for the order in which these ideas build on one another.
+With bounded mismatch the histogram remains the relevant sector. The number of times a label occurs bounds the degree of its phase polynomial. The project uses that degree to compare missing-set states against a full-support reference ensemble and obtain the [optimal total copy order](../science/mismatch-copy-law.md). Return to the [milestone map](MILESTONES.md) for the order in which these ideas build on one another.

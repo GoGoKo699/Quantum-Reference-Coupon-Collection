@@ -1,6 +1,6 @@
-# Fixed unknown phase mismatch
+# Phase mismatch and continuity guarantees
 
-The [matched-phase receiver](linear-budget.md) uses one unknown phase vector for both sources. Suppose instead that the reference carries phases $`\phi_j`$ and the signal carries phases $`\phi_j+\theta_j`$ on its support, with individual mismatches bounded by $`|\theta_j|\le\eta`$. The receiver knows $`\eta`$. The mismatches are arbitrary and remain fixed throughout the run.
+The [matched-phase receiver](linear-budget.md) uses one unknown phase vector for both sources. Suppose instead that the reference carries phases $`\phi_j`$ and the signal carries phases $`\phi_j+\theta_j`$ on its support, with individual mismatches bounded by $`|\theta_j|\le\eta`$. The receiver knows $`\eta`$. The mismatches are arbitrary and remain fixed throughout the run. The [matching-order total copy law](mismatch-copy-law.md) gives the optimal budget for fixed and shrinking widths. The bounds below also address when the exact matched-phase success limit is retained, and how a block decoder with additional signals handles spurious outcomes.
 
 Fix $`\eta>0`$ and a positive missing-set size $`m`$. If $`T,R=O(n)`$, the optimal worst-case success over the missing set, common phases and mismatches tends to zero as $`n\to\infty`$, even for a collective measurement. This holds for every fixed positive $`\eta`$.
 
@@ -36,7 +36,7 @@ For fixed $`K`$, the first term tends to zero because $`m`$ is fixed and $`T=O(n
 
 ## Shrinking mismatch
 
-If the allowed width $`\eta_n`$ shrinks with $`n`$ and $`T\eta_n^2\to0`$, the matched-phase receiver retains its limiting success. The squared overlap of the signals with and without mismatch is at least $`1-\eta_n^2`$ for all sufficiently large $`n`$, because the real part of the average of $`e^{i\theta_j}`$ over the signal support is at least $`\cos\eta_n`$. The trace distance between the two pure $`T`$-copy inputs is at most $`\sqrt{T}\,\eta_n`$. The reference is identical in the two inputs. Alternatively, choose the matched model to have the signal's phases on the support. Extend those phases to missing labels by the reference phases there. Only the reference then changes, with a distance bound of $`\sqrt{R}\,\eta_n`$. Thus $`\min(T,R)\eta_n^2\to0`$ suffices, uniformly over supports and mismatches. The fixed-width converse and this shrinking-width guarantee leave a range of intermediate scalings open.
+If the allowed width $`\eta_n`$ shrinks with $`n`$ and $`T\eta_n^2\to0`$, the matched-phase receiver retains its limiting success. The squared overlap of the signals with and without mismatch is at least $`1-\eta_n^2`$ for all sufficiently large $`n`$, because the real part of the average of $`e^{i\theta_j}`$ over the signal support is at least $`\cos\eta_n`$. The trace distance between the two pure $`T`$-copy inputs is at most $`\sqrt{T}\,\eta_n`$. The reference is identical in the two inputs. Alternatively, choose the matched model to have the signal's phases on the support. Extend those phases to missing labels by the reference phases there. Only the reference then changes, with a distance bound of $`\sqrt{R}\,\eta_n`$. Thus $`\min(T,R)\eta_n^2\to0`$ suffices, uniformly over supports and mismatches. The [total copy law](mismatch-copy-law.md) also covers intermediate scalings. At a given copy split and target width, convergence to the exact matched-phase success curve is a separate question.
 
 ## Independently unknown source phases
 
