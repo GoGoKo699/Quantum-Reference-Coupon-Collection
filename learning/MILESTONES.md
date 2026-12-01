@@ -356,22 +356,22 @@ The map has **11 background/preliminaries milestones** and **19 narrative/innova
 
 **Central question.** What changes if the two sources use different phases for the same label?
 
-**Understanding target.** Compare the two amplitudes for a present–present pair and explain how relative mismatch creates false edges. Distinguish a fixed positive bound on arbitrary labelwise mismatch from a bound $`\eta_n`$ that shrinks fast enough that $`T\eta_n^2\to 0`$.
+**Understanding target.** Compare the two amplitudes for a present–present pair and verify that bounded mismatch changes the present-label degree by order $\eta^2$ per $n$ trials while the missing-label incidence stays $1/(2n)$. Explain how increasing the degree threshold suppresses false inclusions across all labels.
 
 **Prerequisites.** M05–M06, M12, M16, M22.
 
-**Conceptual connection.** At fixed positive mismatch width the optimum worst-case success vanishes at linear budgets, even with collective access. In the stated shrinking regime, continuity in trace distance preserves the matched-phase limit. A common shift of all labelwise mismatches only changes a global phase.
+**Conceptual connection.** A common shift of all labelwise mismatches is a global phase. Label-dependent mismatch makes antisymmetric outcomes possible even when both labels are present. A degree threshold singles out vertices that collect several outcomes, using the width to decide how many repetitions are needed.
 
-**Canonical sources.** [Phase mismatch](../science/phase-mismatch.md) · [Exact shared-profile model](../science/model.md).
+**Canonical sources.** [Robust paired decoder](../science/mismatch-copy-law.md#paired-receiver-with-a-degree-threshold) · [Phase continuity](../science/phase-mismatch.md#shrinking-mismatch) · [Source model](../science/model.md).
 
 ### M30 The complete copy tradeoff
 
 **Central question.** How do the source promise, measurements, inference and lower bounds fit together?
 
-**Understanding target.** Relate the exact $`R=0`$ benchmark, the finite paired construction, the sharp subcritical reference coefficient and the fixed-missing-count linear-budget law. Identify the assumptions and resource costs of each, including the consequence of phase mismatch, and use the worked example to explain what a coherent comparison preserves.
+**Understanding target.** Relate the exact $R=0$ benchmark, the sharp subcritical reference coefficient and the exact matched linear-budget law. For the mismatch extension, explain why deleting signal words on missing labels extracts a polynomial constant coefficient, then use the arc estimate to identify the degree cutoff that an arbitrary collective receiver can afford.
 
 **Prerequisites.** M16, M19, M25, M28–M29.
 
-**Conceptual connection.** The common label phases determine what can interfere. The receiver converts that interference to evidence about membership, and the converse identifies which distinctions remain inaccessible with the supplied samples. Finite verification checks the formulas on enumerated instances alongside the analytic proofs of the scaling limits.
+**Conceptual connection.** The same histogram sectors that preserve interference constrain collective learning under mismatch. The degree receiver and the sector converse give the same total copy order. Evaluate the order for exact matching, a fixed positive width and width $1/\log n$ to locate the three regimes.
 
-**Canonical sources.** [Scientific account](../science/README.md) · [Verification](../verification/README.md) · [Related work](../references/RELATED_WORK.md).
+**Canonical sources.** [Scientific account](../science/README.md) · [Collective mismatch converse](../science/mismatch-copy-law.md#lower-bound-for-arbitrary-collective-receivers) · [Verification](../verification/README.md) · [Related work](../references/RELATED_WORK.md).
