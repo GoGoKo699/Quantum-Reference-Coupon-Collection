@@ -34,7 +34,7 @@ h=\left\lceil\frac{\log(2n/\delta)}{\log(1/q)}\right\rceil,
 \qquad L=\lceil Cnh\rceil.
 ```
 
-Return the labels with degree at least $h$, using a fixed $m$-set if the count is wrong. For each present label $i$, having degree at least $h$ requires an incidence in some size-$h$ subset of the $L$ trials. Therefore
+Return the labels with degree at least $h$, using a fixed $m$-set if the count is wrong. For each present label $i$, having degree at least $h$ requires an incidence in a subset of $`h`$ of the $`L`$ trials. Therefore
 
 ```math
 \Pr(D_i\ge h)\le {L\choose h}(p/n)^h\le q^h .
