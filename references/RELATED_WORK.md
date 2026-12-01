@@ -8,7 +8,7 @@ Nayak and Sinha also study padded coupons, where unknown basis-valued tags occup
 
 [Zhou et al.](https://doi.org/10.34133/2022/9798679) demonstrate optical coupon collection by interfering against a local full-support reference pulse train. Missing labels carry opposite-sign coherent pulses, and the accounting uses photon numbers. Their protocol anticipates coupon recovery with a reference, while the supplied states here have zero signal amplitude at missing labels. The two-source pure-copy tradeoff and collective converse concern this latter interface.
 
-The bounded-mismatch extension retains scalar phases in the original label register and counts the two supplied copy streams. Its [copy law](../science/mismatch-copy-law.md) determines how the best total cost moves between the linear and classical orders as the phase width changes. The padded lower bound does not quantify this regime. The optical experiment uses a reference field and measures photon consumption, a different receiver interface.
+The bounded-mismatch extension retains scalar phases in the original label register and counts the two supplied copy streams. Its [copy law](../science/mismatch-copy-law.md) determines how the best total cost moves between the linear and classical orders as the phase width changes.
 
 ## State comparison and reference frames
 

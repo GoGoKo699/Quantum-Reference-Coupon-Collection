@@ -356,7 +356,7 @@ The map has **11 background/preliminaries milestones** and **19 narrative/innova
 
 **Central question.** What changes if the two sources use different phases for the same label?
 
-**Understanding target.** Compare the two amplitudes for a present–present pair and verify that bounded mismatch changes the present-label degree by order $\eta^2$ per $n$ trials while the missing-label incidence stays $1/(2n)$. Explain how increasing the degree threshold suppresses false inclusions across all labels.
+**Understanding target.** Compare the two amplitudes for a present–present pair. Bound the extra incidence probability at a present label by $2\eta^2/n$ while the missing-label incidence stays $1/(2n)$. Explain how increasing the degree threshold suppresses false inclusions across all labels.
 
 **Prerequisites.** M05–M06, M12, M16, M22.
 
