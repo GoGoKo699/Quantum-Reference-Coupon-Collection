@@ -4,7 +4,7 @@ Keep the [two-source model](model.md), but let the signal phases be $\phi_j+\the
 
 ## The total copy law
 
-Let $B_\delta(n,m,\eta)$ be the smallest total $T+R$ for which a receiver using $T$ signal and $R$ reference copies returns the whole missing set with worst-case error at most $\delta$. The minimization allows arbitrary collective measurements and any split between the sources. Fix $m\ge1$ and $0<\delta<1$. Set $`\eta_* = \min\{\eta,1/4\}`$. With natural logarithms,
+Let $B_\delta(n,m,\eta)$ be the smallest total $T+R$ for which a receiver using $T$ signal and $R$ reference copies returns the whole missing set with worst-case error at most $\delta$. The minimization allows arbitrary collective measurements and any split between the sources. Fix $m\ge1$ and $0\lt\delta\lt1$. Set $`\eta_* = \min\{\eta,1/4\}`$. With natural logarithms,
 
 ```math
 B_\delta(n,m,\eta)
@@ -15,7 +15,7 @@ B_\delta(n,m,\eta)
 
 At $\eta=0$, interpret the fraction as zero. The constants and the minimum $n$ in the scaling can be chosen uniformly in $\eta$, including when $\eta$ depends on $n$. The bounded-mismatch receiver balances the two copy budgets and holds two label registers at a time. Basis sampling supplies the upper bound for larger widths.
 
-For any fixed positive width the total cost is $\Theta(n\log n)$, the order of the zero-reference benchmark. Width $\eta=1/\log n$ gives $\Theta(n\log n/\log\log n)$, and width $\eta\le n^{-a}$ for fixed $a>0$ gives $\Theta(n)$. The law determines total copies up to constants at fixed error. The [matched-phase theorem](linear-budget.md) separately gives the exact limiting success at every fixed positive linear split.
+For any fixed positive width the total cost is $\Theta(n\log n)$, the order of the zero-reference benchmark. Width $\eta=1/\log n$ gives $\Theta(n\log n/\log\log n)$, and width $\eta\le n^{-a}$ for fixed $a\gt0$ gives $\Theta(n)$. The law determines total copies up to constants at fixed error. The [matched-phase theorem](linear-budget.md) separately gives the exact limiting success at every fixed positive linear split.
 
 ## Paired receiver with a degree threshold
 
@@ -40,13 +40,13 @@ Return the labels with degree at least $h$, using a fixed $m$-set if the count i
 \Pr(D_i\ge h)\le {L\choose h}(p/n)^h\le q^h .
 ```
 
-There are at most $n$ present labels, so the total probability of any false inclusion is at most $\delta/2$. For each missing label the degree is binomial with mean $\mu=L/(2n)\ge Ch/2$. Since $h\le\mu/2$, the lower-tail bound is $\Pr(D_i<h)\le e^{-\mu/8}\le e^{-Ch/16}$. A union bound over $m$ labels gives at most $\delta/2$ probability of any missed label.
+There are at most $n$ present labels, so the total probability of any false inclusion is at most $\delta/2$. For each missing label the degree is binomial with mean $\mu=L/(2n)\ge Ch/2$. Since $h\le\mu/2$, the lower-tail bound is $\Pr(D_i\lt h)\le e^{-\mu/8}\le e^{-Ch/16}$. A union bound over $m$ labels gives at most $\delta/2$ probability of any missed label.
 
 For all sufficiently small $\eta$ and sufficiently large $n$, $q\le1/2$. Uniformly in this range, $q$ is within fixed positive factors of $\eta^2+1/n$, so $\log(1/q)$ is within fixed factors of $`\min\{1+\log(1/\eta),\log n\}`$. Thus $2L$ has the order in the theorem. For widths above this small constant, the theorem's expression has order $n\log n$. Basis measurements on $\lceil k\log(k/\delta)\rceil$ signal copies see every present label except with probability at most $\delta$. Both receiver budgets count all specimens consumed. The paired implementation uses $O(\log n)$ elementary quantum gates per pair and classical degree counters.
 
 ## An arc estimate with a growing degree cutoff
 
-Let $0<b\le1/4$ and let $P$ be a complex polynomial of degree at most $K$. For a uniform angle $\Theta$ in $[-b,b]$,
+Let $0\lt b\le1/4$ and let $P$ be a complex polynomial of degree at most $K$. For a uniform angle $\Theta$ in $[-b,b]$,
 
 ```math
 \mathbb E\left|P(e^{i\Theta})\right|^2
@@ -76,9 +76,9 @@ Since $2(K+1)\le 4^K$ for $K\ge1$, this implies the stated estimate. The exponen
 
 ## Lower bound for arbitrary collective receivers
 
-First, $\Omega_{m,\delta}(n)$ copies are necessary at every width. This follows already in the exactly matched model. For a uniform missing set and uniform independent common phases, the [histogram converse](histogram-converse.md) allows a receiver to read the total label histogram first and upper-bounds its success by giving it the membership of observed labels. The probability that any missing label appears in the histogram is at most $mR/n$. If none appears, every $m$-subset of the unseen labels is equally likely and gives the same conditional state. Thus when $T+R\le cn$ for a constant $c<1/2$, the averaged success is at most $mc+1/{\lfloor n/2\rfloor\choose m}$. Taking $c$ small enough gives the claimed lower bound at target success $1-\delta$.
+First, $\Omega_{m,\delta}(n)$ copies are necessary at every width. This follows already in the exactly matched model. For a uniform missing set and uniform independent common phases, the [histogram converse](histogram-converse.md) allows a receiver to read the total label histogram first and upper-bounds its success by giving it the membership of observed labels. The probability that any missing label appears in the histogram is at most $mR/n$. If none appears, every $m$-subset of the unseen labels is equally likely and gives the same conditional state. Thus when $T+R\le cn$ for a constant $c\lt1/2$, the averaged success is at most $mc+1/{\lfloor n/2\rfloor\choose m}$. Taking $c$ small enough gives the claimed lower bound at target success $1-\delta$.
 
-For $\eta>0$ put $b=\eta_*$. Average the unknown common phases independently and uniformly on the circle and the mismatch phases independently and uniformly on $[-b,b]$. Use a uniform prior over the missing sets. The common-phase average dephases the total histogram. As in the [fixed-width argument](phase-mismatch.md#a-reference-state-for-the-converse), let $\rho_0$ be the averaged state with a full-support signal of amplitude modulus $1/\sqrt n$. Let $\rho_M$ be the averaged state with missing set $M$ and amplitude modulus $1/\sqrt k$ on the surviving labels.
+For $\eta\gt0$ put $b=\eta_*$. Average the unknown common phases independently and uniformly on the circle and the mismatch phases independently and uniformly on $[-b,b]$. Use a uniform prior over the missing sets. The common-phase average dephases the total histogram. As in the [fixed-width argument](phase-mismatch.md#a-reference-state-for-the-converse), let $\rho_0$ be the averaged state with a full-support signal of amplitude modulus $1/\sqrt n$. Let $\rho_M$ be the averaged state with missing set $M$ and amplitude modulus $1/\sqrt k$ on the surviving labels.
 
 In a histogram sector with counts $c_j$, test the full-support vector against any fixed vector in the sector. For each $j\in M$, the resulting polynomial in $z_j=e^{i\theta_j}$ has degree at most $c_j$. Its simultaneous constant coefficient in these $m$ variables deletes every word in which a signal register carries a missing label. It equals the corresponding test amplitude of the missing-set vector times $(k/n)^{T/2}$. Hold all other mismatch phases fixed and apply the arc estimate in each of the missing-label variables in turn. On a sector with $c_j\le K$ for all $j\in M$, the averaged squared amplitude is at least $(b/(4\pi e))^{2Km}(k/n)^T$ times the corresponding missing-set value. This holds for every test vector. After averaging the other phases and taking the direct sum over retained sectors, it gives
 
@@ -93,7 +93,7 @@ For an arbitrary missing-set POVM, bound its success on this retained part using
 +\frac{mR}{n(K+1)} .
 ```
 
-The last term uses Markov's inequality on the integer count. Let $A=\log(4\pi e)$ and $X=\log n/[1+\log(1/b)]$. For $X\ge1$, take $K=\lfloor X/(8A)\rfloor$ and suppose $T+R\le cnX$. The arc factor is at most $n^{m/4}$ because $\log(4\pi e/b)\le A[1+\log(1/b)]$. For $n\ge2m$, the factor $(n/k)^T\le e^{2mT/n}\le n^{2mc}$. If $c\le1/8$, the first term is at most $2^m m!n^{-m/2}$. The second is at most $8Amc$. Choosing $c$ sufficiently small in terms of $m$ and $\delta$ rules out success $1-\delta$ for all sufficiently large $n$. Together with the linear lower bound when $X<1$, this proves the order uniformly in the mismatch width.
+The last term uses Markov's inequality on the integer count. Let $A=\log(4\pi e)$ and $X=\log n/[1+\log(1/b)]$. For $X\ge1$, take $K=\lfloor X/(8A)\rfloor$ and suppose $T+R\le cnX$. The arc factor is at most $n^{m/4}$ because $\log(4\pi e/b)\le A[1+\log(1/b)]$. For $n\ge2m$, the factor $(n/k)^T\le e^{2mT/n}\le n^{2mc}$. If $c\le1/8$, the first term is at most $2^m m!n^{-m/2}$. The second is at most $8Amc$. Choosing $c$ sufficiently small in terms of $m$ and $\delta$ rules out success $1-\delta$ for all sufficiently large $n$. Together with the linear lower bound when $X\lt1$, this proves the order uniformly in the mismatch width.
 
 ## Scope
 
