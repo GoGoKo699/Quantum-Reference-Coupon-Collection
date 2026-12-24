@@ -32,3 +32,5 @@ In the bounded-mismatch extension the reference keeps the phases $\phi_i$ and th
 The label axis is known even though coherent relative phases are unknown. Averaging over $\phi$ mixes the state between sectors with different total label counts and leaves same-count alternatives coherent. A joint measurement can use such alternatives. Exact matching of phases is meaningful at the copy interface, and the [mismatch analysis](phase-mismatch.md) specifies how results change when the source phases differ.
 
 This is a copy-access result. State production, shared source calibration, receiver gates and memory have [separate costs](resources.md).
+
+Write $`P^*(T,R;\eta)`$ for minimax success with the additional minimum over all allowed fixed mismatch vectors, suppressing the alphabet and missing-set sizes. The [threshold theorem](mismatch-thresholds.md) evaluates it between transition widths for linear copy counts.

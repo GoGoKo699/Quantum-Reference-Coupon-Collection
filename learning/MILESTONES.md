@@ -360,9 +360,9 @@ The map has **11 background/preliminaries milestones** and **19 narrative/innova
 
 **Prerequisites.** M05–M06, M12, M16, M22.
 
-**Conceptual connection.** A common shift of all labelwise mismatches is a global phase. Label-dependent mismatch makes antisymmetric outcomes possible even when both labels are present. A degree threshold singles out vertices that collect several outcomes, using the width to decide how many repetitions are needed.
+**Conceptual connection.** A common shift of all labelwise mismatches is a global phase. Label-dependent mismatch makes antisymmetric outcomes possible even when both labels are present. A degree threshold singles out vertices that collect several outcomes, using the width to decide how many repetitions are needed. For the collective receiver, distinguish randomizing both source phases independently from randomizing only a common angle. Identify which pilot copies pay for estimating their relative angle.
 
-**Canonical sources.** [Robust paired decoder](../science/mismatch-copy-law.md#paired-receiver-with-a-degree-threshold) · [Phase continuity](../science/phase-mismatch.md#shrinking-mismatch) · [Source model](../science/model.md).
+**Canonical sources.** [Two phase averages](BRS_BRIDGE.md#why-the-two-sources-need-two-random-phases) · [Robust paired decoder](../science/mismatch-copy-law.md#paired-receiver-with-a-degree-threshold) · [Phase continuity](../science/phase-mismatch.md#shrinking-mismatch) · [Source model](../science/model.md).
 
 ### M30 The complete copy tradeoff
 
@@ -372,6 +372,6 @@ The map has **11 background/preliminaries milestones** and **19 narrative/innova
 
 **Prerequisites.** M16, M19, M25, M28–M29.
 
-**Conceptual connection.** The same histogram sectors that preserve interference constrain collective learning under mismatch. The degree receiver and the sector converse give the same total copy order. Evaluate the order for exact matching, a fixed positive width and width $1/\log n$ to locate the three regimes.
+**Conceptual connection.** The same histogram sectors that preserve interference constrain collective learning under mismatch. The degree receiver and the sector converse give the same total copy order. Evaluate the order for exact matching, a fixed positive width and width $1/\log n$ to locate the three regimes. At the finer scale of linear budgets, derive the two-count threshold for width $`n^{-1/3}`$. Explain why projecting away a present ket and its derivative leaves a Poisson tail and why the converse must control coherence between projections.
 
-**Canonical sources.** [Scientific account](../science/README.md) · [Collective mismatch converse](../science/mismatch-copy-law.md#lower-bound-for-arbitrary-collective-receivers) · [Verification](../verification/README.md) · [Related work](../references/RELATED_WORK.md).
+**Canonical sources.** [Scientific account](../science/README.md) · [Exact threshold proof](../science/mismatch-thresholds.md) · [Collective mismatch converse](../science/mismatch-copy-law.md#lower-bound-for-arbitrary-collective-receivers) · [Verification](../verification/README.md) · [Related work](../references/RELATED_WORK.md).
