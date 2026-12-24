@@ -13,6 +13,7 @@ The state copies are specified in the source model. For fixed missing-set size a
 - [Histogram converse and classical threshold](science/histogram-converse.md)
 - [Block receiver and finite decoding gap](science/block-receiver.md)
 - [Exact finite collective problem and linear-budget limit](science/linear-budget.md)
+- [Exact linear-budget success between phase-error thresholds](science/mismatch-thresholds.md)
 - [Optimal total copy scaling under phase mismatch](science/mismatch-copy-law.md)
 - [Fixed-width, continuity and block mismatch estimates](science/phase-mismatch.md)
 - [Copy and implementation costs](science/resources.md)

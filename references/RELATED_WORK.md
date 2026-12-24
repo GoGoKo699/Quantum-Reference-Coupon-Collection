@@ -21,3 +21,7 @@ The bounded-mismatch extension retains scalar phases in the original label regis
 The [minimum-error semidefinite program](https://arxiv.org/abs/quant-ph/0205178), [square-root measurement](https://arxiv.org/abs/quant-ph/0005132) and [Powers–Størmer inequality](https://doi.org/10.1007/BF01645492) are standard tools. The histogram Gram matrix and its random-assignment approximation determine when the square-root measurement attains the limiting minimax optimum. The mismatch converse compares a separate input class with the same copy accounting.
 
 See the [structured bibliography](references.bib) for reference details.
+
+## Counting at shrinking mismatch
+
+The [threshold result](../science/mismatch-thresholds.md) uses familiar optical interference and Poisson statistics. In Zhou et al. the marked slots carry opposite phase and a local reference is available. Here the marked slots have zero signal amplitude, the reference itself costs copies, and the sources have unknown relative phases. The proof transfers both bounds to fixed copy counts. The converse lets an arbitrary receiver act jointly on all labels and uses a finite set of possible phase errors to bound the distinguishability of low difference-port occupations. This differs from basis-valued padding in Nayak and Sinha and sharpens the total-copy order in the bounded scalar mismatch model.
