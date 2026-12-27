@@ -34,3 +34,5 @@ The label axis is known even though coherent relative phases are unknown. Averag
 This is a copy-access result. State production, shared source calibration, receiver gates and memory have [separate costs](resources.md).
 
 Write $`P^*(T,R;\eta)`$ for minimax success with the additional minimum over all allowed fixed mismatch vectors, suppressing the alphabet and missing-set sizes. The [threshold theorem](mismatch-thresholds.md) evaluates it between transition widths for linear copy counts.
+
+For [polynomially many missing labels](growing-support.md), the phases match and the total copy budget is fixed. Optimize the split before receiving any copies. The objective remains exact recovery of the entire set.

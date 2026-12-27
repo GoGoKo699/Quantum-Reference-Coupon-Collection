@@ -6,9 +6,10 @@ From the repository root, run the following with Python 3.9 or newer.
 python3 verification/check_coupon.py
 python3 verification/check_mismatch_copy_law.py
 python3 verification/check_thresholds.py
+python3 verification/check_growing.py
 ```
 
-All three scripts use the Python standard library. The original coupon script enumerates finite computational words and evaluates real probabilities with exact rational arithmetic. The phase tests use fourth roots of unity, for which real and imaginary parts are exact integers. A failed check raises `AssertionError`.
+All four scripts use the Python standard library. The original coupon script enumerates finite computational words and evaluates real probabilities with exact rational arithmetic. The phase tests use fourth roots of unity, for which real and imaginary parts are exact integers. A failed check raises `AssertionError`.
 
 | Check | Finite coverage | Identity checked |
 |---|---|---|
@@ -22,3 +23,5 @@ The mismatch script applies antisymmetric basis vectors directly for 494 small s
 The occupancy limits and the general bounds follow from the analytic proofs. The finite checks exercise their combinatorial and measurement identities in small cases.
 
 The [count threshold check](check_thresholds.py) enumerates binary occupations through eight particles using rational arithmetic. It then orthonormalizes symmetric powers of phase-shifted present kets at width 0.003 for three rate splits and thresholds two through four. The missing ket's weight outside their span, mixed over total counts 0 through 39, agrees with the [limiting tail](../science/mismatch-thresholds.md) to within $`10^{-5}`$ in these examples. The positive-width comparison is a convergence check. It does not test a finite-size minimax formula.
+
+The [growing-set checks](check_growing.py) enumerate 551 subset vectors, verify the lower-sector dimension bound, evaluate three weighted binary tests by diagonalizing their two-state differences and check both purchase curves. Using amplitude in place of squared overlap fails the silence test. A separate finite Poisson example distinguishes guarded single counts from an unconditional two-count threshold. These checks support the [asymptotic proof](../science/growing-support.md).

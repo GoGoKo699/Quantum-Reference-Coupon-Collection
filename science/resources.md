@@ -20,3 +20,7 @@ One measurement in the computational basis per specimen yields the same classica
 ## Collective counting with bounded mismatch
 
 The [threshold receiver](mismatch-thresholds.md) can retain all $`T+R`$ registers. Independent random thinning discards surplus copies. The two pilot settings together use a fraction $`n^{-1/4}`$ of the retained intensity from each source. Their outputs set one common relative rotation for the remaining modes. The conceptual mode implementation uses two input modes per label, additional vacuum ports and number-resolving measurements. Each reported set comes from one trial, including pilot errors and defaults. Pulling this measurement back to the fixed-size copy spaces establishes a POVM without assuming supplied coherent beams, a known global phase or free pilot copies. The cost of compiling it on digital hardware remains separate.
+
+## Counting both sources at the transition
+
+The [growing-set receiver](growing-support.md) uses a predetermined purchase of signals and references. Both the calibration tap and any unused copies count. Implementing the symmetric tensor isometries and the measurements within each pair of total-number sectors may require joint coherent storage of the whole block. The all-signal alternative uses one label register at a time and a classical list of observed labels. The crossover compares copies at equal price. It gives no bound on the ratio of gate counts or laboratory time.
