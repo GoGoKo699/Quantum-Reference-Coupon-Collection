@@ -4,6 +4,14 @@
 
 The signal is a uniform quantum superposition over an unknown support. A second source supplies full-support reference copies. In the matched model both sources use the same unknown phase at each label. In the bounded-mismatch model the signal's phase can differ by at most a known width $\eta$ at each label. The receiver pays separately for copies from each source and returns all missing labels.
 
+**When should you stop buying references?** For $m=\lfloor n^s\rfloor$ missing labels with fixed $0\lt s\lt1$, exactly matched phases and equally priced copies, the [sharp threshold for recovering the entire set](science/growing-support.md) is
+
+```math
+T+R\sim \min(4s,1)\,n\ln n.
+```
+
+Below $s=1/4$, split the budget equally. Estimate the relative phase with a small fraction of each source and use the bright output to screen single counts in the dark output. Above $1/4$, measuring only signals in the label basis achieves the optimal threshold and transition curve. At equality the best split changes within the transition window.
+
 A two-register measurement turns each antisymmetric outcome into an edge joining a missing and a present label. For one missing label, two distinct edges identify it by their intersection. At fixed error this takes $O(n)$ copies from each source. With no reference, even an unrestricted collective measurement on the signals has classical coupon-collection performance and needs $\Theta(n\log n)$ signals for a fixed number of missing labels.
 
 With exactly matched phases, the minimax success law at linear budgets is
@@ -50,6 +58,8 @@ At width $`n^{-1/3}`$, one count is ambiguous and two suffice. With one missing 
 
 5. **Collective receiver with bounded mismatch.** Use the [pilot and difference-port count rule](science/mismatch-thresholds.md#a-receiver-that-estimates-its-own-relative-phase) for the width range above. The pilot uses a vanishing share of both inputs.
 
+6. **Growing missing sets.** For exactly matched phases, choose the split by the [two transition curves](science/growing-support.md#the-transition). With balanced budgets, keep double dark counts and check single dark counts against the total brightness at the same label.
+
 The matched linear-budget receiver uses sources with shared unknown label phases. The robust paired receiver uses only the specified mismatch bound. Charge the signal and reference copies separately, including the reserved signals. See the [implementation resource account](science/resources.md) for receiver work and storage.
 
 | Question | Scientific account |
@@ -65,7 +75,7 @@ The matched linear-budget receiver uses sources with shared unknown label phases
 
 The [learning route](learning/README.md) connects Bartlett, Rudolph and Spekkens's review of reference frames to a four-label example, then proceeds through the receiver and converse in [30 milestones](learning/MILESTONES.md).
 
-Run `python3 verification/check_coupon.py`, `python3 verification/check_mismatch_copy_law.py` and `python3 verification/check_thresholds.py` from the repository root. See the [finite verification guide](verification/README.md) for coverage.
+Run `python3 verification/check_coupon.py`, `python3 verification/check_mismatch_copy_law.py`, `python3 verification/check_thresholds.py` and `python3 verification/check_growing.py` from the repository root. See the [finite verification guide](verification/README.md) for coverage.
 
 ## Purpose and contact
 

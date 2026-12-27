@@ -7,3 +7,5 @@ Two constructions resolve different resource regimes. The [block receiver](block
 The [mismatch copy law](mismatch-copy-law.md) determines the total copy order when the two phase profiles can differ by a known width. It pairs a robust degree decoder with a growing-cutoff histogram converse. The [additional mismatch guarantees](phase-mismatch.md) address continuity of the exact matched limit and blocks using extra signals. The [resource accounting](resources.md) records what the copy statements charge and the different implementation costs of the receivers.
 
 The [exact phase-error thresholds](mismatch-thresholds.md) resolve success at linear budgets between transition windows. The receiver estimates the relative source phase from its own inputs. The converse identifies which occupation numbers can remain distinguishable against a least favorable set of nearby phases.
+
+When the number missing grows polynomially, [the optimal allocation changes](growing-support.md). A brightness test recovers the single-count contribution at balance. Conditional count groups control how much a joint measurement could improve it.

@@ -4,7 +4,11 @@
 
 The state copies are specified in the source model. For fixed missing-set size and linear budgets, the exact limiting minimax success depends on the harmonic combination of the two copy rates. A small paired receiver gives the linear copy scaling, and larger symmetry blocks approach the finite occupancy converse in a different regime. An adversarial labelwise mismatch has a matching-order total copy law with inverse-log dependence on the permitted width.
 
+With matched phases and m=floor(n^s), 0<s<1, exact recovery has optimized total threshold min(4s,1) n ln n. The leading strategy switches from balanced purchases to all signals. At equality compare both curves on the additive n scale. The result assumes fixed budgets chosen before sampling.
+
 ## Scientific routes
+
+- [Growing missing sets and critical success curves](science/growing-support.md)
 
 - [Project overview](README.md)
 - [Connected account](science/README.md)
